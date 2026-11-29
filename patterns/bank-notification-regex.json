@@ -1,9 +1,0 @@
-{
-  "patterns": {
-    "eur_comma_or_dot": "(?:EUR|€)\\s?([0-9]+(?:[.,][0-9]{1,2})?)|([0-9]+(?:[.,][0-9]{1,2})?)\\s?(?:EUR|€)",
-    "usd_dollar": "\\$\\s?([0-9]+(?:,[0-9]{3})*(?:\\.[0-9]{1,2})?)",
-    "gbp_pound": "£\\s?([0-9]+(?:,[0-9]{3})*(?:\\.[0-9]{1,2})?)",
-    "jpy_yen": "(?:¥|JPY\\s?)([0-9,]+)|([0-9,]+)円"
-  },
-  "notes": "Use with Apple Shortcuts 'Match Text' -> 'Get Group from Matched Text'."
-}
